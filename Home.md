@@ -5,6 +5,7 @@ Welcome to the SnaccJamTest wiki!
 ## Sourcetree
 
 ## Unity
+Version used : 2020.1.10f1
 
 ## Visual Studio
 
