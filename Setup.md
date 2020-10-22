@@ -1,3 +1,0 @@
-* SourceTree
-* Unity
-* Visual Studio
