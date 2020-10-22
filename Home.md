@@ -8,7 +8,13 @@ Welcome to the SnaccJamTest wiki!
 
 ## Sourcetree (or use any git alternative you want)
 * Download Sourcetree. https://www.sourcetreeapp.com/
-* 
+* Log in to your github account
+  * Tools > Options > Authentication
+* Click the "+" near the top to add a repository tab.
+* Select "Remote" from the buttons below the tabs.
+* Select your GitHub account.
+* Click the refresh button on the right.
+* Select SnaccJamTest from the list
 
 ## Unity
 * Download the Unity Hub. https://unity3d.com/get-unity/download
