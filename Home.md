@@ -14,7 +14,9 @@ Welcome to the SnaccJamTest wiki!
 * Select "Remote" from the buttons below the tabs.
 * Select your GitHub account.
 * Click the refresh button on the right.
-* Select SnaccJamTest from the list
+* Select SnaccJamTest from the list, click on "clone"
+* Write a Destination path and name for the repository folder.
+* Click the "Pull" button at the top to download the latest version of the project from github.
 
 ## Unity
 * Download the Unity Hub. https://unity3d.com/get-unity/download
