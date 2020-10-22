@@ -3,18 +3,20 @@ Welcome to the SnaccJamTest wiki!
 # Setup
 
 ## GitHub
+* Create a GitHub account. https://github.com/
+* Once it is done, ask Neakiir to be added as a collaborator on the project.
 
-## Sourcetree
+## Sourcetree (or use any git alternative you want)
+* Download Sourcetree. https://www.sourcetreeapp.com/
+* 
 
 ## Unity
 * Download the Unity Hub. https://unity3d.com/get-unity/download
 * Go in the Intalls tab on the left. Click the ADD button.
 * Download Unity 2020.1.10f1 under Official Releases.
-* Under Add modules to your install, select Windows or Mac depending on your case, and WebGL.
+* Under Add modules to your install:
+  * Under Dev tools : Select Visual Studio. (If you prefer you can use VSCode or Rider, but you need to install them manually)
+  * Under Platforms : Select Windows or Mac depending on your case, and WebGL.
 * Once installed, go in the Projects tab on the left. Click the ADD button.
 * Navigate to the SnaccJamTestProject folder and select it.
 * You can now launch the project through the list in the hub!
-
-## Visual Studio
-
-
