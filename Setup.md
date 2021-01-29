@@ -1,7 +1,5 @@
 Welcome to the SnaccJamTest wiki!
 
-# Setup
-
 ## GitHub
 * Create a GitHub account. https://github.com/
 * Once it is done, ask Neakiir to be added as a collaborator on the project.
