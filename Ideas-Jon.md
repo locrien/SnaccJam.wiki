@@ -1,6 +1,6 @@
 # Lost and Found
 
-1. Dynamic animated hidden objects game. RPG style combat fueled by finding?
+1. Dynamic animated hidden objects game. RPG style actions fueled by finding?
 
 2. Find a way to signal an S.O.S, take and share snapshot to determine best? (twitter screenshots?)
 
